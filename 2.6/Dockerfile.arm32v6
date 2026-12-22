@@ -1,4 +1,4 @@
-FROM debian:buster-slim
+FROM debian:bookworm-slim
 
 LABEL maintainer="R3GISTRY"
 LABEL description="Sync in Docker."
@@ -6,7 +6,7 @@ LABEL description="Sync in Docker."
 WORKDIR /tmp/
 
 ADD \
-https://download-cdn.resilio.com/2.6.4/linux-arm/resilio-sync_arm.tar.gz \
+https://download-cdn.resilio.com/2.6.4.1344/linux/arm/0/resilio-sync_arm.tar.gz \
 .
 
 RUN \
